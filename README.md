@@ -17,6 +17,24 @@ Codex에 요청해 자기소개 웹 페이지를 만들고, 공개된 매장 정
 | 실습 자료 | `docs/flexible-work-manual-2024.pdf`, `docs/student-scores.csv` | PDF 문서 분석 실습에 쓰는 정부 문서(고용노동부 「일·생활 균형을 위한 유연근무 활용 매뉴얼」, 2024.10.)와 구글 시트 실습에 쓰는 가상 학생 20명의 점수입니다 |
 | 시간이 남으면 | `resume/samples/` | 과제 3의 자소서 첨삭 에이전트를 시험할 때 쓰는 예시 자소서, 채용 공고, 회사 정보 파일입니다. 앱은 `resume` 폴더에 직접 만듭니다 |
 
+## 면접 연습 챗봇 실행
+
+`interview/chat.py`는 Upstage Solar Mini 4로 동작하는 터미널 면접 연습 챗봇입니다. Python 표준 라이브러리만 사용하며, 대화 기록을 매 API 요청에 전달해 여러 턴의 맥락을 유지합니다. 면접 중 `종료`를 입력하면 답변을 바탕으로 피드백을 제공합니다.
+
+프로젝트는 Python 3.12를 사용하며 별도 패키지 설치 없이 Python 표준 라이브러리만 사용합니다. 저장소 루트에서 처음 한 번 동기화해 `.venv`를 만듭니다.
+
+```powershell
+uv sync
+```
+
+부모 폴더의 `sesac-day02/.env`에 `UPSTAGE_API_KEY`가 있으면 다음 명령으로 면접 챗봇을 실행할 수 있습니다.
+
+```powershell
+uv run python interview/chat.py
+```
+
+가상환경을 직접 활성화하려면 PowerShell에서 `.\.venv\Scripts\Activate.ps1`을 실행한 뒤 `python interview/chat.py`를 실행합니다. 또는 `UPSTAGE_API_KEY` 환경 변수를 직접 설정해도 됩니다. API 키를 저장소에 복사하거나 공개하지 마세요.
+
 ## 제출할 내용
 
 오늘 배운 핵심 개념 두 가지(MCP와 스킬)에 관한 질문에 내 말로 답합니다. 제출 절차와 마감은 문서 "3일차 과제형 실습"의 08절을 따릅니다.

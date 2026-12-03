@@ -1,0 +1,9 @@
+[project]
+name = "sesac-day03"
+version = "0.1.0"
+description = "Sesac day 3 practice projects"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "streamlit>=1.68.0",
+]

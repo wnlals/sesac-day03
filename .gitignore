@@ -17,5 +17,18 @@ __pycache__/
 # Playwright MCP 가 저장소 맨 위에 만드는 폴더
 .playwright-mcp/
 
+# 이 작업공간에서만 사용하는 Codex MCP 설정
+.codex/config.toml
+
 # Superpowers 플러그인이 화면 목업을 띄울 때 만드는 폴더
 .superpowers/
+
+# Vite / React 빌드 산출물과 설치한 패키지
+/node_modules/
+/dist/
+
+# AI Times collector output and local resume state
+collect/*.csv
+collect/*.csv.tmp
+collect/.aitimes-progress.json
+collect/.aitimes-progress.json.tmp
